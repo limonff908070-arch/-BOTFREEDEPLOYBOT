@@ -47,7 +47,7 @@ if sys.stderr.encoding and sys.stderr.encoding.lower() != "utf-8":
 
 # ── config.py ────────────────────────────────────────────────────────────────
 ADMIN_ID         = 6013092363
-MASTER_BOT_TOKEN = "8615315287:AAFmzxLHRFtT0uBp6teqdTaj8m7kSWF8gek"
+MASTER_BOT_TOKEN = "8820345753:AAE9VSruvukuUE--0ZLC-1I1VDM4UEoPTxM"
 BASE_DIR         = os.path.dirname(os.path.abspath(__file__))
 BOTS_BASE_DIR    = os.path.join(BASE_DIR, "bots")
 PYTHON_PATH      = sys.executable
